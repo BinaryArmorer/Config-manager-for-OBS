@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37906.3 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConfigManagerForOBS", "ConfigManagerForOBS\ConfigManagerForOBS.csproj", "{56408DDC-4331-4D51-9B5F-A007E814516E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{56408DDC-4331-4D51-9B5F-A007E814516E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{56408DDC-4331-4D51-9B5F-A007E814516E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{56408DDC-4331-4D51-9B5F-A007E814516E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{56408DDC-4331-4D51-9B5F-A007E814516E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7C5FB3B2-692E-492E-936A-37BEE00CFA45}
+	EndGlobalSection
+EndGlobal
