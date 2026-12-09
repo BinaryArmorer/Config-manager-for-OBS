@@ -216,4 +216,10 @@
   <data name="lableSectionConfigSettings" xml:space="preserve">
     <value>Список настроек конфига</value>
   </data>
+  <data name="MsgConfigAlreadyExistOverwrite" xml:space="preserve">
+    <value>Конфиг уже существует, перезаписать?</value>
+  </data>
+  <data name="MsgConfigDeleteConfirm" xml:space="preserve">
+    <value>Вы уверены что хотите удалить конфиг</value>
+  </data>
 </root>

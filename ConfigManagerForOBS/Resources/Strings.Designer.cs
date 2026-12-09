@@ -178,6 +178,15 @@ namespace ConfigManagerForOBS.Resources {
         }
         
         /// <summary>
+        ///   Ищет локализованную строку, похожую на Config already exist, overwrite?.
+        /// </summary>
+        public static string MsgConfigAlreadyExistOverwrite {
+            get {
+                return ResourceManager.GetString("MsgConfigAlreadyExistOverwrite", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Ищет локализованную строку, похожую на Config already exists!.
         /// </summary>
         public static string MsgConfigAlreadyExists {
@@ -237,6 +246,15 @@ namespace ConfigManagerForOBS.Resources {
         public static string MsgConfigCreateError {
             get {
                 return ResourceManager.GetString("MsgConfigCreateError", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Ищет локализованную строку, похожую на Are you sure you want to delete the config.
+        /// </summary>
+        public static string MsgConfigDeleteConfirm {
+            get {
+                return ResourceManager.GetString("MsgConfigDeleteConfirm", resourceCulture);
             }
         }
         

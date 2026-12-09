@@ -93,8 +93,24 @@ namespace ConfigManagerForOBS
                 {
                     if (textBoxConfigName.Text == conf)
                     {
-                        Msg.Warning(Strings.MsgConfigAlreadyExists);
-                        return;
+                        MessageBoxResult result = Msg.Question(Strings.MsgConfigAlreadyExistOverwrite);
+
+                        if (result == MessageBoxResult.Yes)
+                        {
+                            try
+                            {
+                                DirControl.RecursiveDelDir(conf);
+                            }
+                            catch (Exception ex)
+                            {
+                                Msg.Error(Strings.MsgConfigDeleteError, ex);
+                                return;
+                            }
+                        }
+                        else if (result == MessageBoxResult.No)
+                        {
+                            return;
+                        }
                     }
                 }
 
@@ -153,14 +169,19 @@ namespace ConfigManagerForOBS
                 return;
             }
 
-            try
+            MessageBoxResult result = Msg.Question(Strings.MsgConfigDeleteConfirm + " \"" + listBoxConfigs.SelectedItem.ToString() + "\" ?");
+
+            if (result == MessageBoxResult.Yes) 
             {
-                DirControl.RecursiveDelDir(System.IO.Path.Combine(ConfigsFolderPath, listBoxConfigs.SelectedItem.ToString()));
-                Msg.Info(Strings.MsgConfigDeleted);
-            }
-            catch (Exception ex)
-            {
-                Msg.Error(Strings.MsgConfigDeleteError, ex);
+                try
+                {
+                    DirControl.RecursiveDelDir(System.IO.Path.Combine(ConfigsFolderPath, listBoxConfigs.SelectedItem.ToString()));
+                    Msg.Info(Strings.MsgConfigDeleted);
+                }
+                catch (Exception ex)
+                {
+                    Msg.Error(Strings.MsgConfigDeleteError, ex);
+                }
             }
 
             UpdateListBox();
