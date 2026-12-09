@@ -160,15 +160,6 @@ namespace ConfigManagerForOBS.Resources {
         }
         
         /// <summary>
-        ///   Ищет локализованную строку, похожую на .
-        /// </summary>
-        public static string lableSectionButtons {
-            get {
-                return ResourceManager.GetString("lableSectionButtons", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Ищет локализованную строку, похожую на Configs list.
         /// </summary>
         public static string lableSectionConfigs {

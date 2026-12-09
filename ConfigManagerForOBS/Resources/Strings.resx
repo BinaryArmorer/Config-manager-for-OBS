@@ -216,7 +216,4 @@
   <data name="lableSectionConfigSettings" xml:space="preserve">
     <value>Config settings list</value>
   </data>
-  <data name="lableSectionButtons" xml:space="preserve">
-    <value />
-  </data>
 </root>
