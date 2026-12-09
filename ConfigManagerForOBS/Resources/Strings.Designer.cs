@@ -97,6 +97,42 @@ namespace ConfigManagerForOBS.Resources {
         }
         
         /// <summary>
+        ///   Ищет локализованную строку, похожую на Open configs folder.
+        /// </summary>
+        public static string btOpenConfigsFolder {
+            get {
+                return ResourceManager.GetString("btOpenConfigsFolder", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Ищет локализованную строку, похожую на Open folder current config.
+        /// </summary>
+        public static string btOpenOBSconfig {
+            get {
+                return ResourceManager.GetString("btOpenOBSconfig", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Ищет локализованную строку, похожую на Specify OBS config folder.
+        /// </summary>
+        public static string btSpecifyOBSconfigFolder {
+            get {
+                return ResourceManager.GetString("btSpecifyOBSconfigFolder", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Ищет локализованную строку, похожую на Specify save folder for configs.
+        /// </summary>
+        public static string btSpecifySaveFolderForConfigs {
+            get {
+                return ResourceManager.GetString("btSpecifySaveFolderForConfigs", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Ищет локализованную строку, похожую на Close manager.
         /// </summary>
         public static string checkboxAutoClose {
@@ -106,7 +142,7 @@ namespace ConfigManagerForOBS.Resources {
         }
         
         /// <summary>
-        ///   Ищет локализованную строку, похожую на Auto run OBS.
+        ///   Ищет локализованную строку, похожую на Controlling the shutdown and launch of OBS.
         /// </summary>
         public static string checkboxAutoRunOBS {
             get {
@@ -120,6 +156,33 @@ namespace ConfigManagerForOBS.Resources {
         public static string labelConfigName {
             get {
                 return ResourceManager.GetString("labelConfigName", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Ищет локализованную строку, похожую на .
+        /// </summary>
+        public static string lableSectionButtons {
+            get {
+                return ResourceManager.GetString("lableSectionButtons", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Ищет локализованную строку, похожую на Configs list.
+        /// </summary>
+        public static string lableSectionConfigs {
+            get {
+                return ResourceManager.GetString("lableSectionConfigs", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Ищет локализованную строку, похожую на Config settings list.
+        /// </summary>
+        public static string lableSectionConfigSettings {
+            get {
+                return ResourceManager.GetString("lableSectionConfigSettings", resourceCulture);
             }
         }
         

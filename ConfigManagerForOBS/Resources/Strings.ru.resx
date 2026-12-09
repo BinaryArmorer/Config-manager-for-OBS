@@ -124,7 +124,7 @@
     <value>Создать конфиг</value>
   </data>
   <data name="checkboxAutoRunOBS" xml:space="preserve">
-    <value>Автозапуск OBS</value>
+    <value>Управление отключением и запуском OBS</value>
   </data>
   <data name="checkboxAutoClose" xml:space="preserve">
     <value>Закрывать менеджер</value>
@@ -197,5 +197,27 @@
   </data>
   <data name="MsgConfigApplyError" xml:space="preserve">
     <value>Ошибка при применении конфига:\n{0}</value>
+  </data>
+  <data name="btOpenOBSconfig" xml:space="preserve">
+    <value>Открыть папку текущего конфига</value>
+  </data>
+  <data name="btOpenConfigsFolder" xml:space="preserve">
+    <value>Открыть папку с конфигами</value>
+  </data>
+  <data name="btSpecifyOBSconfigFolder" xml:space="preserve">
+    <value>Указать папку конфига OBS</value>
+  </data>
+  <data name="btSpecifySaveFolderForConfigs" xml:space="preserve">
+    <value>Указать папку для сохранения конфигов</value>
+  </data>
+  <data name="lableSectionConfigs" xml:space="preserve">
+    <value>Список конфигов</value>
+  </data>
+  <data name="lableSectionConfigSettings" xml:space="preserve">
+    <value>Список настроек конфига</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="lableSectionButtons" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
   </data>
 </root>

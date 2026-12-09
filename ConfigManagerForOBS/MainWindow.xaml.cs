@@ -237,5 +237,23 @@ namespace ConfigManagerForOBS
         {
             textBoxConfigName.Text = "";
         }
+
+        private void btOpenConfigsFolder_Click(object sender, RoutedEventArgs e)
+        {
+            return;
+        }
+        private void btOpenOBSconfig_Click(object sender, RoutedEventArgs e)
+        {
+            return;
+        }
+        private void btSpecifyOBSconfigFolder_Click(object sender, RoutedEventArgs e)
+        {
+            return;
+        }
+        private void btSpecifySaveFolderForConfigs_Click(object sender, RoutedEventArgs e)
+        {
+            return;
+        }
+
     }
 }

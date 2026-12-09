@@ -124,7 +124,7 @@
     <value>Create config</value>
   </data>
   <data name="checkboxAutoRunOBS" xml:space="preserve">
-    <value>Auto run OBS</value>
+    <value>Controlling the shutdown and launch of OBS</value>
   </data>
   <data name="checkboxAutoClose" xml:space="preserve">
     <value>Close manager</value>
@@ -197,5 +197,26 @@
   </data>
   <data name="MsgConfigApplyError" xml:space="preserve">
     <value>Error applying config:\n{0}</value>
+  </data>
+  <data name="btOpenOBSconfig" xml:space="preserve">
+    <value>Open folder current config</value>
+  </data>
+  <data name="btOpenConfigsFolder" xml:space="preserve">
+    <value>Open configs folder</value>
+  </data>
+  <data name="btSpecifyOBSconfigFolder" xml:space="preserve">
+    <value>Specify OBS config folder</value>
+  </data>
+  <data name="btSpecifySaveFolderForConfigs" xml:space="preserve">
+    <value>Specify save folder for configs</value>
+  </data>
+  <data name="lableSectionConfigs" xml:space="preserve">
+    <value>Configs list</value>
+  </data>
+  <data name="lableSectionConfigSettings" xml:space="preserve">
+    <value>Config settings list</value>
+  </data>
+  <data name="lableSectionButtons" xml:space="preserve">
+    <value />
   </data>
 </root>
