@@ -8,7 +8,7 @@ The program was created to create backups of the entire OBS settings folder. The
 - [x] Cloning configs
 - [x] Deleting configs
 - [x] Applying configs
-- [ ] Overwriting configs
+- [x] Overwriting configs
 - [ ] Auto‑launch and auto‑shutdown of OBS
 - [ ] Ability to select the OBS settings directory
 - [ ] Freezing the app while OBS is running or completely disabling it when applying the config
@@ -23,7 +23,7 @@ The program was created to create backups of the entire OBS settings folder. The
 - [x] Клонирование конфигов
 - [x] Удаление конфигов
 - [x] Применение конфигов
-- [ ] Перезапись конфигов
+- [x] Перезапись конфигов
 - [ ] Автозапуск и автоотключение OBS
 - [ ] Возможность выбирать директорию настроек obs
 - [ ] Заморозка приложения при включенном OBS или полное отключение при применении конфига
