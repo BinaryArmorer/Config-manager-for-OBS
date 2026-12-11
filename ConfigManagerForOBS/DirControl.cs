@@ -2,6 +2,7 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
+using System.Diagnostics;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -40,5 +41,19 @@ namespace ConfigManagerForOBS
                 Directory.Delete(targetForDelete, true);
             }
         }
+
+        public static void OpenDir(string targetForOpen) // Рекурсивное удаление папки
+        {
+            if (Directory.Exists(targetForOpen))
+            {
+                Process.Start("explorer.exe", targetForOpen);
+            }
+            else
+            {
+                Directory.CreateDirectory(targetForOpen);
+                Process.Start("explorer.exe", targetForOpen);
+            }
+        }
+
     }
 }

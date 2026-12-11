@@ -1,9 +1,11 @@
 ﻿using System;
 using System.IO;
+using System.Diagnostics;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
 using System.Linq;
 using System.Text;
+using System.Text.Json;
 using System.Threading.Tasks;
 using System.Windows;
 using System.Windows.Controls;
@@ -210,11 +212,11 @@ namespace ConfigManagerForOBS
 
         private void btOpenConfigsFolder_Click(object sender, RoutedEventArgs e)
         {
-            return;
+            DirControl.OpenDir(ConfigsFolderPath);
         }
         private void btOpenOBSconfig_Click(object sender, RoutedEventArgs e)
         {
-            return;
+            DirControl.OpenDir(OBSpath);
         }
         private void btSpecifyOBSconfigFolder_Click(object sender, RoutedEventArgs e)
         {
